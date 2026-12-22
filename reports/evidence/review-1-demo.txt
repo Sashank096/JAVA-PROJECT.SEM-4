@@ -1,0 +1,53 @@
+﻿Employee Management & Workforce Intelligence System
+Review 1 prototype | In-memory demonstration data
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Full name: Department: Job title: Email: Employee added with ID E001.
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Employee ID: Date (YYYY-MM-DD): Attendance (PRESENT/ABSENT): Attendance recorded: E001 | 2026-12-22 | PRESENT.
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Employee ID: Start date (YYYY-MM-DD): End date (YYYY-MM-DD): Reason: Leave request L001 submitted as PENDING.
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Leave request ID: 1 Approve | 2 Reject: Leave request L001 marked APPROVED.
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Workforce summary
+Active employees: 1
+Attendance records: 1
+Pending leave requests: 0
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Active employees:
+E001 | Sashank Review Demo | Information Technology | Student Developer | sashank.review@example.com
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Attendance history:
+E001 | 2026-12-22 | PRESENT
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Leave requests:
+L001 | E001 | 2026-12-29 to 2026-12-30 | Family event | APPROVED
+
+1 Add employee | 2 List | 3 Search | 4 Update | 5 Deactivate
+6 Record attendance | 7 Attendance history | 8 Apply leave
+9 Leave requests | 10 Decide leave | 11 Summary | 0 Exit
+Choose an option: Thank you. Prototype closed.
