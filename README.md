@@ -139,28 +139,64 @@ Final application demonstration.
 
 ## 📂 Project Structure
 
-The project will follow a modular Java package structure as development
-progresses.
+The Review 1 prototype uses a small Java package structure and keeps its
+design report, tests, and demonstration evidence alongside the source.
 
-``` text
+```text
 Employee-Management-Workforce-Intelligence/
-│
 ├── README.md
-│
 ├── docs/
-│   ├── design/
-│   └── Reviews/
-│
-├── src/
-│   └── main/
-│       └── java/
-│
-├── database/
-│
+│   ├── Reviews/REVIEW-1.md
+│   └── design/class-diagram.md
+├── src/main/java/edu/aditya/hr/
+│   ├── Main.java
+│   ├── Employee.java
+│   ├── AttendanceRecord.java
+│   ├── LeaveRequest.java
+│   └── WorkforceService.java
 ├── tests/
-│
-└── reports/
+│   ├── Review1SmokeTest.java
+│   └── review-1-demo-input.txt
+└── reports/evidence/
+    ├── review-1-demo.png
+    ├── review-1-demo.txt
+    └── review-1-tests.txt
 ```
+
+## ▶️ Run the Review 1 Prototype
+
+Requires a JDK (Java 8 or later). From the repository root in PowerShell:
+
+```powershell
+$build = Join-Path $env:TEMP "java-project-review1-build"
+New-Item -ItemType Directory -Force $build | Out-Null
+$sources = Get-ChildItem src\main\java -Filter *.java -Recurse | ForEach-Object { $_.FullName }
+javac -encoding UTF-8 -d $build $sources tests\Review1SmokeTest.java
+if ($LASTEXITCODE -ne 0) { throw "Compilation failed." }
+java -cp $build edu.aditya.hr.Main
+```
+
+Run the focused checks after compiling:
+
+```powershell
+java -ea -cp $build edu.aditya.hr.Review1SmokeTest
+```
+
+The current prototype stores records in memory only. Data is reset when the
+program exits; database connectivity and persistence are later-review work.
+
+## 📄 Review 1 Materials
+
+- [Review 1 report, requirements, scope, and presentation checklist](docs/Reviews/REVIEW-1.md)
+- [Rendered class diagram](docs/design/class-diagram.md)
+- [Smoke test source](tests/Review1SmokeTest.java)
+- [Scripted demonstration inputs](tests/review-1-demo-input.txt)
+- [Saved demonstration transcript](reports/evidence/review-1-demo.txt)
+- [Saved smoke-test result](reports/evidence/review-1-tests.txt)
+
+The following image shows output from a successful run of the prototype:
+
+![Review 1 console demonstration](reports/evidence/review-1-demo.png)
 
 ## 🚀 Project Development Approach
 
@@ -185,15 +221,15 @@ will be integrated during the final development stage.
 
 ## 📌 Current Development Status
 
-**Current Stage: Cornerstone Review 1 -- Preparation and Initial
-Development**
+**Current Stage: Cornerstone Review 1 -- Initial prototype implemented**
 
-The project is currently in its planning and design stage. Problem
-definition, requirements analysis, module planning, class design and the
-initial Java console prototype are the primary development priorities.
+The problem definition, scope, requirements, module plan, class design,
+and menu-driven Java console prototype are documented in the Review 1
+report. The prototype supports in-memory employee, attendance, and leave
+workflows and has a focused smoke test.
 
-Further functionality will be implemented progressively according to the
-three-review evaluation schedule.
+Records are not yet persisted. Collections and file storage are planned
+for Review 2; MySQL/JDBC integration is planned for Review 3.
 
 ------------------------------------------------------------------------
 
